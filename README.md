@@ -1,5 +1,7 @@
 # CALM Timelapse (`calm-timelapse`)
 
+> **2nd Place Winner — FINOS Fall 2026 Hackathon** ([Announcement](https://lists.finos.org/g/ai-evals-framework/message/6)) · **Team:** Akshar Prabhu Desai (solo)
+
 **What it is:** Converts Git history across one or multiple repositories into `@finos/calm-cli`-validated CALM timelines (`1.2` / `1.3`), point-in-time snapshots, and an offline HTML player showing applicable ADRs for any snapshot in time alongside **Multi-Hop Blast Radius** analysis.  
 **Why it matters:** Reviewers and auditors can see what an architecture looked like on any past date, why it changed, and what breaks if a node fails—without pre-saving versioned JSON snapshots or reading raw Git diffs (`Track 3: Features`).  
 **In Future:** Analyze bugs, incidents, feature requests, and human resources spent on architectural changes as part of retrospectives.  
